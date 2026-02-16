@@ -1,0 +1,5 @@
+" ~/.vimrc.local: machine-local vim settings
+" This file is intentionally not tracked by git.
+
+" Example:
+" set colorcolumn=100
