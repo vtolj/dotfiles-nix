@@ -1,0 +1,8 @@
+# ~/.zshrc.local: machine-local aliases, paths, and secrets
+# This file is intentionally not tracked by git.
+
+# Example: kubeconfig shortcuts
+# alias kprod='kubectl --kubeconfig="$HOME/.kube/config-prod"'
+
+# Example: personal shortcuts
+# alias notes='cd "$HOME/Documents/Notes"'
