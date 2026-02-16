@@ -1,0 +1,6 @@
+# ~/.tmux.conf.local: machine-local tmux settings
+# This file is intentionally not tracked by git.
+
+# Example session shortcuts:
+# bind-key 1 switch-client -t work
+# bind-key 2 switch-client -t personal
