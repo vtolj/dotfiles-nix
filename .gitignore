@@ -1,0 +1,7 @@
+.DS_Store
+.idea/
+
+# Local overrides (not tracked)
+zsh/.zshrc.local
+tmux/.tmux.conf.local
+vim/.vimrc.local
